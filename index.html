@@ -9,69 +9,75 @@
         content="Sitio web de CompuSistemas SOL GT, empresa dedicada a ofrecer productos y servicios tecnológicos."
     >
     <title>CompuSistemas SOL GT | Soluciones tecnológicas</title>
+
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <header>
-        <p>CompuSistemas SOL GT</p>
+    <header class="header">
+        <p class="header__name">CompuSistemas SOL GT</p>
 
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+        <nav class="navigation" aria-label="Navegación principal">
+            <ul class="navigation__list">
+                <li><a class="navigation__link" href="#inicio">Inicio</a></li>
+                <li><a class="navigation__link" href="#servicios">Servicios</a></li>
+                <li><a class="navigation__link" href="#productos">Productos</a></li>
+                <li><a class="navigation__link" href="#contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main class="main">
 
-        <section id="inicio">
-            <h1>Soluciones tecnológicas para tus necesidades</h1>
+        <section class="hero" id="inicio">
+            <h1 class="hero__title">
+                Soluciones tecnológicas para tus necesidades
+            </h1>
 
-            <p>
+            <p class="hero__description">
                 En CompuSistemas SOL GT ofrecemos productos, mantenimiento y
                 soporte tecnológico para personas y empresas.
             </p>
         </section>
 
-        <section id="servicios">
-            <h2>Nuestros servicios</h2>
+        <section class="services" id="servicios">
+            <h2 class="services__title">Nuestros servicios</h2>
 
-            <article>
-                <h3>Mantenimiento de computadoras</h3>
+            <div class="cards">
+                <article class="card">
+                    <h3 class="card__title">Mantenimiento de computadoras</h3>
 
-                <p>
-                    Realizamos mantenimiento preventivo y correctivo para
-                    computadoras de escritorio y portátiles.
-                </p>
-            </article>
+                    <p class="card__description">
+                        Realizamos mantenimiento preventivo y correctivo para
+                        computadoras de escritorio y portátiles.
+                    </p>
+                </article>
 
-            <article>
-                <h3>Soporte técnico</h3>
+                <article class="card">
+                    <h3 class="card__title">Soporte técnico</h3>
 
-                <p>
-                    Brindamos ayuda para resolver problemas relacionados con
-                    programas, equipos y sistemas informáticos.
-                </p>
-            </article>
+                    <p class="card__description">
+                        Brindamos ayuda para resolver problemas relacionados con
+                        programas, equipos y sistemas informáticos.
+                    </p>
+                </article>
 
-            <article>
-                <h3>Venta de productos</h3>
+                <article class="card">
+                    <h3 class="card__title">Venta de productos</h3>
 
-                <p>
-                    Ofrecemos accesorios, dispositivos y productos tecnológicos
-                    para diferentes necesidades.
-                </p>
-            </article>
+                    <p class="card__description">
+                        Ofrecemos accesorios, dispositivos y productos tecnológicos
+                        para diferentes necesidades.
+                    </p>
+                </article>
+            </div>
         </section>
 
-        <section id="productos">
-            <h2>Productos tecnológicos</h2>
+        <section class="products" id="productos">
+            <h2 class="products__title">Productos tecnológicos</h2>
 
-            <p>
+            <p class="products__description">
                 Contamos con diferentes productos y accesorios tecnológicos
                 para estudiantes, hogares y empresas.
             </p>
@@ -79,10 +85,10 @@
 
     </main>
 
-    <footer id="contacto">
-        <h2>Información de contacto</h2>
+    <footer class="footer" id="contacto">
+        <h2 class="footer__title">Información de contacto</h2>
 
-        <address>
+        <address class="footer__address">
             <p>
                 Correo:
                 <a href="mailto:monzonmanuel@compusistemassolgt.com">
